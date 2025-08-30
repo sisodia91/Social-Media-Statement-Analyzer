@@ -1,0 +1,4 @@
+
+REDDIT_CLIENT_ID = "zdt7kCFpFNHJ7FAMrKB18w"
+REDDIT_CLIENT_SECRET = "FebtGntXpnElLoAGG9Gc8trdvwn5nA"
+REDDIT_USER_AGENT = "SentimentAnalyzer:v1.0 by u/CityUsed2173"
